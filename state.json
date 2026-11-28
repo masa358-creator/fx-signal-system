@@ -17,10 +17,10 @@
   "EURCHF": "BUY:B",
   "GBPCHF": "BUY:B",
   "AUDNZD": "NEUTRAL",
-  "BTCUSD": "BUY:B",
+  "BTCUSD": "NEUTRAL",
   "ETHUSD": "NEUTRAL",
   "LTCUSD": "NEUTRAL",
-  "XRPUSD": "SELL:B",
+  "XRPUSD": "NEUTRAL",
   "BCHUSD": "NEUTRAL",
   "ADAUSD": "NEUTRAL",
   "SOLUSD": "NEUTRAL",
@@ -28,5 +28,5 @@
   "DOTUSD": "BUY:B",
   "LINKUSD": "BUY:B",
   "BNBUSD": "NEUTRAL",
-  "LNKUSD": "BUY:B"
+  "LNKUSD": "NEUTRAL"
 }
