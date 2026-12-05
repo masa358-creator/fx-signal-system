@@ -18,15 +18,15 @@
   "GBPCHF": "NEUTRAL",
   "AUDNZD": "NEUTRAL",
   "BTCUSD": "BUY:A",
-  "ETHUSD": "BUY:A",
-  "LTCUSD": "BUY:A",
-  "XRPUSD": "BUY:B",
-  "BCHUSD": "BUY:A",
+  "ETHUSD": "BUY:B",
+  "LTCUSD": "BUY:B",
+  "XRPUSD": "NEUTRAL",
+  "BCHUSD": "BUY:B",
   "ADAUSD": "BUY:A",
-  "SOLUSD": "BUY:A",
+  "SOLUSD": "NEUTRAL",
   "DOGEUSD": "BUY:B",
   "DOTUSD": "BUY:A",
   "LINKUSD": "BUY:B",
-  "BNBUSD": "BUY:A",
-  "LNKUSD": "BUY:A"
+  "BNBUSD": "BUY:B",
+  "LNKUSD": "BUY:B"
 }
