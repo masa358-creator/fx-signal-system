@@ -21,12 +21,12 @@
   "ETHUSD": "NEUTRAL",
   "LTCUSD": "NEUTRAL",
   "XRPUSD": "NEUTRAL",
-  "BCHUSD": "BUY:B",
-  "ADAUSD": "BUY:B",
-  "SOLUSD": "BUY:A",
+  "BCHUSD": "NEUTRAL",
+  "ADAUSD": "NEUTRAL",
+  "SOLUSD": "NEUTRAL",
   "DOGEUSD": "BUY:B",
-  "DOTUSD": "BUY:B",
+  "DOTUSD": "NEUTRAL",
   "LINKUSD": "BUY:B",
-  "BNBUSD": "NEUTRAL",
-  "LNKUSD": "BUY:B"
+  "BNBUSD": "SELL:B",
+  "LNKUSD": "NEUTRAL"
 }
