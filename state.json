@@ -17,7 +17,7 @@
   "EURCHF": "NEUTRAL",
   "GBPCHF": "BUY:B",
   "AUDNZD": "BUY:B",
-  "BTCUSD": "BUY:A",
+  "BTCUSD": "BUY:B",
   "ETHUSD": "BUY:B",
   "LTCUSD": "BUY:B",
   "XRPUSD": "BUY:B",
@@ -25,8 +25,8 @@
   "ADAUSD": "BUY:B",
   "SOLUSD": "BUY:B",
   "DOGEUSD": "BUY:B",
-  "DOTUSD": "BUY:A",
+  "DOTUSD": "BUY:B",
   "LINKUSD": "BUY:B",
-  "BNBUSD": "BUY:A",
+  "BNBUSD": "BUY:B",
   "LNKUSD": "BUY:B"
 }
